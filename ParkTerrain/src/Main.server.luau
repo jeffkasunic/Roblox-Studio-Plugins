@@ -333,10 +333,10 @@ end
 
 local toolbar = plugin:CreateToolbar("Park terrain")
 local button = toolbar:CreateButton(
-	"Generate terrain",
+	"Build Terrain",
 	"Grow terrain around the WellSite markers, replacing what this button made before. Settings are attributes on Workspace.Terrain.",
 	"",
-	"Generate terrain"
+	"Build Terrain"
 )
 button.ClickableWhenViewportHidden = true
 
