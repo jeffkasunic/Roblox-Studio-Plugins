@@ -15,7 +15,7 @@ local CollectionService = game:GetService("CollectionService")
 local RunService = game:GetService("RunService")
 local Workspace = game:GetService("Workspace")
 
-local WellSites = require(script.Parent:WaitForChild("WellSites"))
+local WellSites = require((script.Parent :: Instance):WaitForChild("WellSites"))
 
 local RES = 4 -- terrain voxels are 4 studs
 -- Roblox draws the ground half a voxel above where occupancy alone puts it: a voxel spanning y0 to y0 + RES with
